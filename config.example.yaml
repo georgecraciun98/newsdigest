@@ -1,0 +1,26 @@
+# Copy this file to config.yaml and edit it.
+
+# Only include articles published in the last N hours.
+hours: 24
+
+# At most this many articles per feed.
+max_per_feed: 8
+
+feeds:
+  - name: Hacker News
+    url: https://hnrss.org/frontpage
+    category: Tech
+  - name: The Verge
+    url: https://www.theverge.com/rss/index.xml
+    category: Tech
+  - name: Deutsche Welle
+    url: https://rss.dw.com/rdf/rss-de-all
+    category: German News
+  - name: BBC World
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+    category: World
+
+# Optional keyword filters (case-insensitive, matched in title and summary).
+filters:
+  include: []
+  exclude: [sponsored, advertisement]
